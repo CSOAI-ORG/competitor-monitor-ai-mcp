@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "competitor-monitor-ai-mcp"
-version = "1.0.10"
+version = "1.0.11"
 readme = "README.md"
 description = "Competitor Monitor Ai MCP server. Tools: add competitor, get competitor info, track mention. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-competitor-monitor-ai-mcp = "server:main"
-competitor_monitor_ai_mcp = "server:main"
+competitor-monitor-ai-mcp = "competitor_monitor_ai_mcp.server:main"
+competitor_monitor_ai_mcp = "competitor_monitor_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["competitor_monitor_ai_mcp"]

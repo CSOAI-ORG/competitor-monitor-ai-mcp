@@ -11,7 +11,7 @@ import uuid
 import random
 import sys, os
 
-from auth_middleware import check_access
+from .auth_middleware import check_access
 from mcp.server.fastmcp import FastMCP
 from collections import defaultdict
 
